@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivian Rodriguez Li</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="Vivian Rodriguez Li — full-stack software engineer in San Francisco. Vue, TypeScript, Java, Spring Boot. Climber, baker, BJJ, dragon boat.">
+  <script src="boot.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ INTRO: kinetic initials (about 1 s, once per session, any click or key skips) ============ -->
+  <div id="intro" aria-hidden="true">
+    <div class="intro-letters">
+      <span class="intro-letter" data-final="V">V</span>
+      <span class="intro-letter" data-final="R">R</span>
+      <span class="intro-letter" data-final="L">L</span>
+    </div>
+    <div class="intro-panels"><i></i><i></i><i></i></div>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav-logo" aria-label="Back to top">VRL</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#play">Play</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-ink nav-resume" href="assets/vivian-rodriguez-li_resume.pdf" target="_blank" rel="noopener">Résumé PDF ↗</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO: who, what, proof ============ -->
+    <section class="hero">
+      <div class="hero-meta">
+        <p class="tag">Coding from San Francisco</p>
+        <p class="tag">Vue · TypeScript · Java · Spring Boot · PostgreSQL</p>
+      </div>
+      <h1 class="hero-title">
+        <span class="sr-only">Vivian Rodriguez Li, full-stack software engineer</span>
+        <span class="kinetic" aria-hidden="true">SENDING</span>
+        <span class="kinetic outline" aria-hidden="true">ENGINEER</span>
+      </h1>
+      <div class="hero-foot">
+        <div class="hero-copy">
+          <p class="hero-lede">Hi, I'm <strong>Vivian Rodriguez Li</strong>. I turn product specs into shipped features, working end to end across Vue/TypeScript and Java/Spring Boot.</p>
+          <div class="hero-cta">
+            <a class="btn btn-ink" href="#work">See my work ↓</a>
+            <a class="btn btn-lav" href="assets/vivian-rodriguez-li_resume.pdf" target="_blank" rel="noopener">Résumé PDF ↗</a>
+            <a class="btn btn-peach" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <ul class="hero-proof">
+          <li><b>24+</b><span>client-facing features shipped</span></li>
+          <li><b>3 yrs</b><span>of full stack experience</span></li>
+        </ul>
+      </div>
+      <p class="hero-off">Off the clock I'm sending boulders, rolling on the mats (BJJ), cooking/baking in the kitchen.</p>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>CODE ✦ CLIMB ✦ BAKE ✦ ROLL ✦ CODE ✦ CLIMB ✦ BAKE ✦ ROLL ✦&nbsp;</span>
+          <span>CODE ✦ CLIMB ✦ BAKE ✦ ROLL ✦ CODE ✦ CLIMB ✦ BAKE ✦ ROLL ✦&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="about">
+      <h2 class="section-title spaced">A B O U T</h2>
+      <div class="about-grid">
+        <div class="about-stack" data-depth>
+          <div class="slab slab-1"><span>Applied Math</span><small>UC Berkeley · Data Science · 2023</small></div>
+          <div class="slab slab-2"><span>Full Stack</span><small>Banyan Infrastructure · 2023 → now</small></div>
+          <div class="slab slab-3"><span>Sending</span><small>on the wall &amp; in production</small></div>
+        </div>
+        <div class="about-copy">
+          <p class="big">I'm a full-stack software engineer. I take PRDs apart into tickets, write the technical design docs, and ship features end to end in Vue/TypeScript and Java/Spring Boot.</p>
+          <p>I partner with product, design, QA and Customer Success, and I write the user docs that go with what I ship. I maintain the team's AI instruction files and use Claude to turn ideas into features.</p>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h3 class="skill-label">Frontend</h3>
+              <ul class="chips chips-lav"><li>JavaScript</li><li>TypeScript</li><li>Vue.js</li><li>Quasar</li><li>HTML5 / CSS3</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-label">Backend &amp; Data</h3>
+              <ul class="chips chips-mint"><li>Java</li><li>Spring Boot</li><li>REST APIs</li><li>PostgreSQL</li><li>Python</li></ul>
+            </div>
+            <div class="skill-group">
+              <h3 class="skill-label">AI &amp; Tools</h3>
+              <ul class="chips chips-butter"><li>Claude</li><li>Prompt engineering</li><li>Figma</li><li>Storybook</li><li>Git</li></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WORK: case studies, testimonial, experience ============ -->
+    <section id="work" class="work">
+      <h2 class="section-title spaced">W O R K</h2>
+      <p class="section-sub">Three projects from Banyan Infrastructure, where I've worked full stack on a project finance platform since Nov 2023.</p>
+
+      <div class="cases">
+        <article class="case case-lav">
+          <div class="case-art">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration: a dashboard made of tiles, with one tile being dragged into place">
+              <rect x="4" y="4" width="312" height="192" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="18" y="18" width="134" height="78" fill="var(--mint)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="32" y="62" width="16" height="22" fill="var(--ink)"/><rect x="56" y="48" width="16" height="36" fill="var(--ink)"/><rect x="80" y="56" width="16" height="28" fill="var(--ink)"/><rect x="104" y="36" width="16" height="48" fill="var(--ink)"/>
+              <rect x="166" y="18" width="136" height="78" fill="var(--butter)" stroke="var(--ink)" stroke-width="3"/>
+              <polyline points="180,80 206,62 230,70 256,44 288,36" fill="none" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+              <rect x="18" y="110" width="84" height="72" fill="var(--pink)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="32" y="126" width="40" height="8" fill="var(--ink)" opacity=".5"/><rect x="32" y="142" width="56" height="22" fill="var(--ink)"/>
+              <rect x="116" y="110" width="186" height="72" fill="none" stroke="var(--ink)" stroke-width="3" stroke-dasharray="8 6"/>
+              <g transform="translate(140 102) rotate(-4)">
+                <rect width="170" height="66" fill="var(--sky)" stroke="var(--ink)" stroke-width="3"/>
+                <rect x="12" y="12" width="146" height="8" fill="var(--ink)"/><rect x="12" y="28" width="120" height="6" fill="var(--ink)" opacity=".45"/><rect x="12" y="40" width="132" height="6" fill="var(--ink)" opacity=".45"/><rect x="12" y="52" width="96" height="6" fill="var(--ink)" opacity=".45"/>
+              </g>
+              <path d="M262 150 L262 182 L270 174 L276 188 L282 185 L276 172 L288 172 Z" fill="var(--paper)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+            </svg>
+            <p class="case-note">Illustration, not the real product UI</p>
+          </div>
+          <div class="case-body">
+            <p class="case-kicker">Case 01 · Full stack</p>
+            <h3>Dashboard Builder</h3>
+            <p class="case-outcome">Customers compose their own reporting views.</p>
+            <dl class="case-facts">
+              <div><dt>Problem</dt><dd>Every customer wanted portfolio reporting their way, and each new view meant another custom page request.</dd></div>
+              <div><dt>What I built</dt><dd>The configurable dashboard (tile library, multi-step configuration, preview, drag-to-reorder layout).</dd></div>
+            </dl>
+            <ul class="case-stack"><li>Vue</li><li>TypeScript</li><li>Quasar</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+          </div>
+        </article>
+
+        <article class="case case-mint">
+          <div class="case-art">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration: a messy spreadsheet being mapped into clean, validated fields">
+              <rect x="4" y="4" width="312" height="192" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/>
+              <g stroke="var(--ink)" stroke-width="2">
+                <rect x="18" y="24" width="132" height="152" fill="var(--paper)" stroke-width="3"/>
+                <rect x="18" y="24" width="132" height="22" fill="var(--butter)" stroke-width="3"/>
+                <line x1="62" y1="24" x2="62" y2="176"/><line x1="106" y1="24" x2="106" y2="176"/>
+                <line x1="18" y1="72" x2="150" y2="72"/><line x1="18" y1="98" x2="150" y2="98"/><line x1="18" y1="124" x2="150" y2="124"/><line x1="18" y1="150" x2="150" y2="150"/>
+              </g>
+              <rect x="64" y="74" width="84" height="48" fill="var(--lav)" opacity=".7" stroke="var(--ink)" stroke-width="3" stroke-dasharray="6 4"/>
+              <path d="M162 100 H196" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+              <path d="M188 90 L200 100 L188 110" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              <g font-family="Space Mono, monospace" font-size="12" font-weight="700" fill="var(--ink)">
+                <rect x="210" y="40" width="94" height="28" rx="14" fill="var(--mint)" stroke="var(--ink)" stroke-width="3"/><text x="222" y="58">entity ✓</text>
+                <rect x="210" y="86" width="94" height="28" rx="14" fill="var(--peach)" stroke="var(--ink)" stroke-width="3"/><text x="222" y="104">period ✓</text>
+                <rect x="210" y="132" width="94" height="28" rx="14" fill="var(--sky)" stroke="var(--ink)" stroke-width="3"/><text x="222" y="150">unit ✓</text>
+              </g>
+            </svg>
+            <p class="case-note">Illustration, not the real product UI</p>
+          </div>
+          <div class="case-body">
+            <p class="case-kicker">Case 02 · Frontend lead</p>
+            <h3>Excel Importer</h3>
+            <p class="case-outcome">About 50% less manual effort for Customer Success, and easier customer data onboarding.</p>
+            <dl class="case-facts">
+              <div><dt>Problem</dt><dd>Getting customer data out of spreadsheets and into the platform was slow, manual work for Customer Success.</dd></div>
+              <div><dt>My role</dt><dd>Frontend lead for the importer.</dd></div>
+              <div><dt>What I built</dt><dd>The spreadsheet widget: annotation, table segmentation, and field and unit mapping.</dd></div>
+              <div><dt>Key decision</dt><dd>Guardrails over cleanup. Unit selection, a forced auto-format step and import-library success indicators.</dd></div>
+            </dl>
+            <ul class="case-stack"><li>Vue</li><li>TypeScript</li><li>Quasar</li></ul>
+          </div>
+        </article>
+
+        <article class="case case-peach">
+          <div class="case-art">
+            <svg viewBox="0 0 320 200" role="img" aria-label="Illustration: a component library with a sidebar of components and a table, chart and button preview">
+              <rect x="4" y="4" width="312" height="192" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="4" y="4" width="86" height="192" fill="var(--lav)" stroke="var(--ink)" stroke-width="3"/>
+              <g fill="var(--ink)"><rect x="16" y="22" width="56" height="8"/><rect x="16" y="44" width="46" height="6" opacity=".55"/><rect x="16" y="60" width="52" height="6" opacity=".55"/><rect x="16" y="76" width="40" height="6" opacity=".55"/><rect x="16" y="92" width="50" height="6" opacity=".55"/><rect x="16" y="108" width="44" height="6" opacity=".55"/></g>
+              <rect x="12" y="54" width="68" height="18" fill="none" stroke="var(--ink)" stroke-width="2.5"/>
+              <rect x="104" y="20" width="200" height="78" fill="var(--paper)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="104" y="20" width="200" height="18" fill="var(--butter)" stroke="var(--ink)" stroke-width="3"/>
+              <g stroke="var(--ink)" stroke-width="2"><line x1="104" y1="58" x2="304" y2="58"/><line x1="104" y1="78" x2="304" y2="78"/><line x1="170" y1="20" x2="170" y2="98"/><line x1="236" y1="20" x2="236" y2="98"/></g>
+              <rect x="104" y="110" width="128" height="74" fill="var(--mint)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="118" y="148" width="14" height="24" fill="var(--ink)"/><rect x="140" y="132" width="14" height="40" fill="var(--pink)" stroke="var(--ink)" stroke-width="2"/><rect x="162" y="140" width="14" height="32" fill="var(--ink)"/>
+              <polyline points="118,130 146,122 170,128 214,118" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+              <rect x="244" y="132" width="62" height="30" rx="15" fill="var(--peach)" stroke="var(--ink)" stroke-width="3"/>
+              <rect x="258" y="144" width="34" height="6" fill="var(--ink)"/>
+            </svg>
+            <p class="case-note">Illustration, not the real product UI</p>
+          </div>
+          <div class="case-body">
+            <p class="case-kicker">Case 03 · Shared library, co-lead</p>
+            <h3>UI component library</h3>
+            <p class="case-outcome">One standardized set of reusable UI components across the platform's apps.</p>
+            <dl class="case-facts">
+              <div><dt>Problem</dt><dd>The platform's apps needed one shared set of UI components that matched the company's design system.</dd></div>
+              <div><dt>My role</dt><dd>Helped lead two engineers to finish the shared Vue/TypeScript library, built in Storybook.</dd></div>
+              <div><dt>Key decision</dt><dd>With the UI designer, I prioritized charts and tables first, because those are what users rely on most.</dd></div>
+              <div><dt>What I built</dt><dd>Table features (pagination, recursive rows, metric and equation tables), multi-axis and custom-color charts, and loading states. I wrote the ticket specs from the Figma designs using Claude's Figma integration.</dd></div>
+            </dl>
+            <ul class="case-stack"><li>Vue</li><li>TypeScript</li><li>Storybook</li><li>Figma</li><li>Claude</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <figure class="testimonial">
+        <blockquote>
+          <p>What particularly stands out to me is her critical thinking and proactive approach. She doesn't simply focus on implementing requirements; she asks thoughtful questions, considers different perspectives, and offers valuable suggestions that help improve both the product and the overall development process.</p>
+          <p>She brings a strong sense of ownership, technical curiosity, and product awareness to the team.</p>
+        </blockquote>
+        <figcaption><strong>Sumin Yu</strong> · Senior Software Engineer, Banyan Infrastructure <span>LinkedIn recommendation · Nov 2026</span></figcaption>
+      </figure>
+
+      <h3 class="sub-title" id="experience">Where I've worked</h3>
+      <ol class="work-list">
+        <li class="work-item accent-lav">
+          <div class="work-index" aria-hidden="true"></div>
+          <a class="frame" href="https://banyaninfrastructure.com/" target="_blank" rel="noopener">
+            <div class="frame-bar"><i></i><i></i><i></i><span>banyaninfrastructure.com</span></div>
+            <div class="frame-shot">
+              <img src="assets/work/banyan.png" alt="Banyan Infrastructure website" loading="lazy">
+              <div class="frame-fallback">Banyan<br>Infrastructure</div>
+            </div>
+          </a>
+          <div class="work-info">
+            <h4>Banyan Infrastructure</h4>
+            <p class="role">Software Engineer, Full Stack · Nov 2023 – Present</p>
+            <p>Shipped 24+ client-facing features on a project finance platform. Besides the three case studies above, I delivered the Tax Equity transferee and sponsor tooling and wrote its technical design doc.</p>
+          </div>
+        </li>
+        <li class="work-item accent-mint">
+          <div class="work-index" aria-hidden="true"></div>
+          <a class="frame" href="https://www.mosaicboulders.com/" target="_blank" rel="noopener">
+            <div class="frame-bar"><i></i><i></i><i></i><span>mosaicboulders.com</span></div>
+            <div class="frame-shot">
+              <img src="assets/work/mosaic-boulders.png" alt="Mosaic Boulders website" loading="lazy">
+              <div class="frame-fallback">Mosaic<br>Boulders</div>
+            </div>
+          </a>
+          <div class="work-info">
+            <h4>Mosaic Boulders</h4>
+            <p class="role">Receptionist · Aug 2022 – Aug 2024</p>
+            <p>Front desk at my climbing gym: customer service for 80+ daily visitors, check-ins, point-of-sale transactions and restocking inventory.</p>
+          </div>
+        </li>
+        <li class="work-item accent-butter">
+          <div class="work-index" aria-hidden="true"></div>
+          <a class="frame" href="https://kendobrands.com/" target="_blank" rel="noopener">
+            <div class="frame-bar"><i></i><i></i><i></i><span>kendobrands.com</span></div>
+            <div class="frame-shot">
+              <img src="assets/work/kendo-brands.png" alt="KENDO Brands website" loading="lazy">
+              <div class="frame-fallback">KENDO<br>Brands</div>
+            </div>
+          </a>
+          <div class="work-info">
+            <h4>KENDO Brands</h4>
+            <p class="role">Data Analyst Intern · May – Aug 2022</p>
+            <p>Built 5+ dashboards from Microsoft Dynamics AX data for real-time monitoring of inventory, risk and punctuality, and an internal Product Request Form website used by 15+ coworkers.</p>
+          </div>
+        </li>
+        <li class="work-item accent-pink">
+          <div class="work-index" aria-hidden="true"></div>
+          <a class="frame" href="https://uhs.berkeley.edu/" target="_blank" rel="noopener">
+            <div class="frame-bar"><i></i><i></i><i></i><span>uhs.berkeley.edu</span></div>
+            <div class="frame-shot">
+              <img src="assets/work/uc-berkeley-uhs.png" alt="UC Berkeley University Health Services website" loading="lazy">
+              <div class="frame-fallback">UC Berkeley<br>UHS</div>
+            </div>
+          </a>
+          <div class="work-info">
+            <h4>UC Berkeley University Health Services</h4>
+            <p class="role">Nutrition Outreach Worker · Aug 2021 – May 2023</p>
+            <p>Led 3+ nutrition workshops and produced educational content for students that reached 6K+ views.</p>
+          </div>
+        </li>
+        <li class="work-item accent-peach">
+          <div class="work-index" aria-hidden="true"></div>
+          <a class="frame" href="https://www.kprsinc.com/" target="_blank" rel="noopener">
+            <div class="frame-bar"><i></i><i></i><i></i><span>kprsinc.com</span></div>
+            <div class="frame-shot">
+              <img src="assets/work/kprs.png" alt="KPRS Construction Services website" loading="lazy">
+              <div class="frame-fallback">KPRS</div>
+            </div>
+          </a>
+          <div class="work-info">
+            <h4>KPRS Construction Services</h4>
+            <p class="role">Leadership &amp; Development Intern / IT Intern · May – Aug 2021</p>
+            <p>Mined Procore data and used Oracle for risk analysis to identify areas for improvement, and built 13 learning modules for 40+ employees.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PHOTO TUNNEL (pseudo-3D scroll) ============ -->
+    <section class="tunnel" aria-label="Photos of Vivian climbing, baking, rolling and paddling">
+      <div class="tunnel-sticky">
+        <div class="tunnel-stage" id="tunnelStage">
+          <!-- me.jpg is always first; main.js shuffles the rest on each visit -->
+          <figure class="tw" data-first><img src="assets/images/web/me.jpg" alt="Vivian smiling" loading="lazy" decoding="async"><figcaption>me!</figcaption></figure>
+          <figure class="tw"><img src="assets/images/web/baking.jpg" alt="Homemade baked goods from a pop-up cafe Vivian hosted" loading="lazy" decoding="async"><figcaption>a cafe i hosted with homemade baked goods</figcaption></figure>
+          <figure class="tw"><img src="assets/images/web/bjj.jpg" alt="Vivian at Brazilian jiu-jitsu" loading="lazy" decoding="async"><figcaption>arm bar?</figcaption></figure>
+          <figure class="tw"><img src="assets/images/web/bjj-group.jpg" alt="Vivian with her BJJ group" loading="lazy" decoding="async"><figcaption>amazonians</figcaption></figure>
+          <figure class="tw"><img src="assets/images/web/dragon-boat.jpg" alt="Dragon boat paddling" loading="lazy" decoding="async"><figcaption>race day</figcaption></figure>
+          <figure class="tw"><img src="assets/images/web/trad.jpg" alt="Vivian trad climbing outdoors" loading="lazy" decoding="async"><figcaption>outdoor sending</figcaption></figure>
+          <figure class="tw"><video src="assets/images/web/indoor-send.mp4" poster="assets/images/web/indoor-send-poster.jpg" muted loop playsinline preload="none" aria-label="Vivian sending an indoor boulder problem"></video><figcaption>cave is my fav</figcaption></figure>
+          <figure class="tw"><video src="assets/images/web/pull-up.mp4" poster="assets/images/web/pull-up-poster.jpg" muted loop playsinline preload="none" aria-label="Vivian doing pull-ups"></video><figcaption>does this count?</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLAY: games + passions ============ -->
+    <section id="play" class="play">
+      <h2 class="section-title spaced">P L A Y</h2>
+      <p class="section-sub">Two small games and the things I do off the clock.</p>
+
+      <div class="game-controls">
+        <button type="button" class="game-arrow" data-dir="-1" aria-label="Previous game">←</button>
+        <div class="game-tabs" role="tablist" aria-label="Games">
+          <button type="button" role="tab" id="tab-climb" aria-controls="slide-climb" aria-selected="true" data-slide="0">01 · Climb</button>
+          <button type="button" role="tab" id="tab-roll" aria-controls="slide-roll" aria-selected="false" data-slide="1">02 · Roll</button>
+        </div>
+        <button type="button" class="game-arrow" data-dir="1" aria-label="Next game">→</button>
+      </div>
+
+      <div class="game-viewport">
+        <div class="game-track" id="gameTrack">
+
+          <!-- ---------- slide 1: climbing wall = career route ---------- -->
+          <div class="game-slide" id="slide-climb" role="tabpanel" aria-labelledby="tab-climb">
+            <div class="wall-head">
+              <h3 class="section-title">SEND IT<span class="dot">.</span></h3>
+              <p class="section-sub">Every hold is a stop on my route so far, from Berkeley to Banyan. Hover a hold (or tap it) and the cat pounces onto it. Get her to the top to see where the route goes next.</p>
+              <p class="wall-stats"><span id="moves">0</span> moves · <span id="sendMsg">project in progress</span></p>
+            </div>
+            <div class="wall" id="wall-board">
+              <div class="wall-grid" aria-hidden="true"></div>
+              <!-- holds and their labels are injected by main.js from the ROUTE list -->
+              <div class="cat" id="cat" aria-hidden="true">
+                <svg viewBox="0 0 120 100" class="cat-svg">
+                  <path class="cat-tail" d="M22 70 C 2 64, 4 36, 18 30" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>
+                  <ellipse cx="52" cy="70" rx="32" ry="20" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                  <g class="cat-head">
+                    <path d="M70 38 L74 16 L86 30 Z" fill="var(--lav)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+                    <path d="M92 30 L104 16 L106 40 Z" fill="var(--lav)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+                    <circle cx="88" cy="48" r="20" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                    <circle cx="82" cy="46" r="3.2" fill="var(--ink)"/>
+                    <circle cx="96" cy="46" r="3.2" fill="var(--ink)"/>
+                    <path d="M86 54 Q89 57 92 54" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+                    <circle cx="78" cy="53" r="3" fill="var(--pink)"/>
+                    <circle cx="100" cy="53" r="3" fill="var(--pink)"/>
+                  </g>
+                  <rect x="30" y="80" width="10" height="14" rx="5" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                  <rect x="62" y="80" width="10" height="14" rx="5" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                </svg>
+              </div>
+              <div class="sent-banner" id="sentBanner">SENT! ✦</div>
+            </div>
+            <div class="route-card" id="routeCard" aria-live="polite"></div>
+          </div>
+
+          <!-- ---------- slide 2: BJJ cat vs. mouse ---------- -->
+          <div class="game-slide" id="slide-roll" role="tabpanel" aria-labelledby="tab-roll" inert>
+            <div class="wall-head">
+              <h3 class="section-title">ROLL IT<span class="dot">.</span></h3>
+              <p class="section-sub">Pick a move and the cat will submit her training partner. Everybody taps, bows and resets. No mice were harmed.</p>
+              <p class="wall-stats"><span id="taps">0</span> taps · <span id="moveName">pick a move</span></p>
+            </div>
+            <div class="mat" id="mat">
+              <svg viewBox="0 0 600 320" class="mat-svg" role="img" aria-label="A cat and a mouse on a jiu-jitsu mat">
+                <!-- mat -->
+                <rect x="0" y="262" width="600" height="58" fill="var(--mint)" stroke="var(--ink)" stroke-width="4"/>
+                <line x1="150" y1="262" x2="150" y2="320" stroke="var(--ink)" stroke-width="2" opacity=".35"/>
+                <line x1="300" y1="262" x2="300" y2="320" stroke="var(--ink)" stroke-width="2" opacity=".35"/>
+                <line x1="450" y1="262" x2="450" y2="320" stroke="var(--ink)" stroke-width="2" opacity=".35"/>
+
+                <!-- cat (origin = feet, facing right) -->
+                <g id="bjjCat">
+                  <path d="M-30 -26 C -54 -30, -56 -60, -42 -66" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>
+                  <rect x="-24" y="-16" width="11" height="18" rx="5.5" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                  <rect x="12" y="-16" width="11" height="18" rx="5.5" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                  <ellipse cx="0" cy="-32" rx="34" ry="21" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                  <path d="M-4 -52 L 2 -12" stroke="var(--ink)" stroke-width="7"/><!-- black belt -->
+                  <path d="M18 -78 L22 -100 L34 -86 Z" fill="var(--lav)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+                  <path d="M40 -86 L52 -100 L54 -76 Z" fill="var(--lav)" stroke="var(--ink)" stroke-width="4" stroke-linejoin="round"/>
+                  <circle cx="36" cy="-64" r="20" fill="var(--lav)" stroke="var(--ink)" stroke-width="4"/>
+                  <circle cx="30" cy="-66" r="3.2" fill="var(--ink)"/>
+                  <circle cx="44" cy="-66" r="3.2" fill="var(--ink)"/>
+                  <path d="M34 -58 Q37 -55 40 -58" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="25" cy="-59" r="3" fill="var(--pink)"/>
+                  <circle cx="48" cy="-59" r="3" fill="var(--pink)"/>
+                </g>
+
+                <!-- mouse (origin = feet, facing left) -->
+                <g id="bjjMouse">
+                  <path d="M24 -14 C 52 -10, 58 -42, 40 -48" fill="none" stroke="var(--mouse-tail)" stroke-width="4" stroke-linecap="round"/>
+                  <ellipse cx="-12" cy="-2" rx="8" ry="5" fill="var(--mouse)" stroke="var(--ink)" stroke-width="3"/>
+                  <ellipse cx="12" cy="-2" rx="8" ry="5" fill="var(--mouse)" stroke="var(--ink)" stroke-width="3"/>
+                  <ellipse cx="0" cy="-22" rx="27" ry="18" fill="var(--mouse)" stroke="var(--ink)" stroke-width="4"/>
+                  <circle cx="-14" cy="-60" r="11" fill="var(--mouse)" stroke="var(--ink)" stroke-width="4"/>
+                  <circle cx="-14" cy="-60" r="5" fill="var(--pink)"/>
+                  <circle cx="-40" cy="-56" r="11" fill="var(--mouse)" stroke="var(--ink)" stroke-width="4"/>
+                  <circle cx="-40" cy="-56" r="5" fill="var(--pink)"/>
+                  <circle cx="-28" cy="-38" r="15" fill="var(--mouse)" stroke="var(--ink)" stroke-width="4"/>
+                  <circle cx="-43" cy="-35" r="3.5" fill="var(--pink)" stroke="var(--ink)" stroke-width="1.5"/>
+                  <g class="m-eyes"><circle cx="-34" cy="-41" r="2.5" fill="var(--ink)"/><circle cx="-24" cy="-42" r="2.5" fill="var(--ink)"/></g>
+                  <g class="m-eyes-tap" opacity="0" stroke="var(--ink)" stroke-width="2.2" fill="none" stroke-linecap="round">
+                    <path d="M-37 -44 L-33 -41 L-37 -38"/><path d="M-21 -45 L-25 -42 L-21 -39"/>
+                  </g>
+                  <path d="M-44 -32 L-56 -30 M-44 -30 L-55 -25" stroke="var(--ink)" stroke-width="1.5"/>
+
+                  <!-- move overlays (cat limbs), drawn relative to the mouse -->
+                  <g class="ov" data-ov="armbar">
+                    <path class="limb-out" pathLength="1" d="M-14 -28 L-46 -104"/>
+                    <path class="limb-in mouse-limb" pathLength="1" d="M-14 -28 L-46 -104"/>
+                    <path class="limb-out" pathLength="1" d="M-78 -70 L-12 -98"/>
+                    <path class="limb-in" pathLength="1" d="M-78 -70 L-12 -98"/>
+                    <path class="limb-out" pathLength="1" d="M-84 -46 L-20 -74"/>
+                    <path class="limb-in" pathLength="1" d="M-84 -46 L-20 -74"/>
+                  </g>
+                  <g class="ov" data-ov="triangle">
+                    <path class="limb-out" pathLength="1" d="M8 -10 L-30 -84 L-70 -10 Z"/>
+                    <path class="limb-in" pathLength="1" d="M8 -10 L-30 -84 L-70 -10 Z"/>
+                  </g>
+                  <g class="ov" data-ov="rnc">
+                    <path class="limb-out" pathLength="1" d="M18 -46 C -2 -54, -50 -34, -42 -20 C -34 -8, -2 -14, 12 -26"/>
+                    <path class="limb-in" pathLength="1" d="M18 -46 C -2 -54, -50 -34, -42 -20 C -34 -8, -2 -14, 12 -26"/>
+                  </g>
+                </g>
+
+                <!-- tap bubble -->
+                <g id="tapBubble" opacity="0">
+                  <rect x="-58" y="-24" width="116" height="40" rx="6" fill="var(--butter)" stroke="var(--ink)" stroke-width="4"/>
+                  <text x="0" y="5" text-anchor="middle" font-family="Archivo Black, Arial Black, sans-serif" font-size="22" fill="var(--ink)">TAP TAP!</text>
+                </g>
+              </svg>
+            </div>
+            <div class="move-buttons" role="group" aria-label="Choose a move">
+              <button type="button" class="btn btn-lav" data-move="triangle">Triangle</button>
+              <button type="button" class="btn btn-peach" data-move="armbar">Arm bar</button>
+              <button type="button" class="btn btn-mint" data-move="rnc">Rear naked choke</button>
+            </div>
+            <p class="move-desc" id="moveDesc" aria-live="polite">&nbsp;</p>
+          </div>
+
+        </div>
+      </div>
+
+      <h3 class="sub-title">Off the clock</h3>
+      <div class="passion-grid">
+        <article class="passion bg-mint">
+          <span class="p-num">01</span>
+          <h4>Climbing</h4>
+          <p>Bouldering and projecting problems. It's the reason there's a cat on the wall up there.</p>
+        </article>
+        <a class="passion passion-link bg-peach" href="https://substack.com/@vvsouris" target="_blank" rel="noopener">
+          <span class="p-num">02</span>
+          <h4>Cooking &amp; Baking</h4>
+          <p>Recipes and kitchen experiments, written up on my Substack.</p>
+          <span class="p-cta">Read on Substack ↗</span>
+        </a>
+        <article class="passion bg-lav">
+          <span class="p-num">03</span>
+          <h4>Brazilian Jiu-Jitsu</h4>
+          <p>Problem-solving with leverage, one roll at a time.</p>
+        </article>
+        <article class="passion bg-pink">
+          <span class="p-num">04</span>
+          <img class="p-logo" src="assets/images/web/syz.png" alt="Sigma Psi Zeta logo" width="56" height="46" loading="lazy">
+          <h4>Sigma Psi Zeta</h4>
+          <p>My sorority at UC Berkeley.</p>
+        </article>
+        <article class="passion bg-butter">
+          <span class="p-num">05</span>
+          <h4>Cal Dragon Boat</h4>
+          <p>Paddling in sync with a crew of twenty.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="contact">
+      <h2 class="sr-only">Let's talk</h2>
+      <div class="stack-letters" aria-hidden="true">
+        <div class="stack-row">LLLL eeee tttt ''' ssss</div>
+        <div class="stack-row big">LET'S TALK</div>
+        <div class="stack-row">tttt aaaa llll kkkk</div>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-ink btn-xl" href="assets/vivian-rodriguez-li_resume.pdf" target="_blank" rel="noopener">Résumé (PDF) ↗</a>
+        <a class="btn btn-peach" href="mailto:vivianerl49@berkeley.edu">vivianerl49@berkeley.edu</a>
+        <a class="btn btn-lav" href="https://www.linkedin.com/in/vivian-rodriguez-li" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Vivian Rodriguez Li</span>
+    <span>Sending Developer · San Francisco</span>
+    <button type="button" class="hood-open" id="hoodOpen" aria-haspopup="dialog">Under the hood ⚙</button>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <!-- ============ UNDER THE HOOD ============ -->
+  <dialog class="hood" id="hood" aria-labelledby="hoodTitle">
+   <div class="hood-inner">
+    <form method="dialog"><button class="hood-close" aria-label="Close">✕</button></form>
+    <h2 id="hoodTitle">Under the hood</h2>
+    <ul>
+      <li><b>Handwritten.</b> One HTML file, one stylesheet and plain JavaScript. No framework, no build step, no npm packages, no analytics or third-party scripts. The only outside request is Google Fonts.</li>
+      <li><b>Small.</b> <span id="hoodWeight">The JavaScript is a few kilobytes.</span></li>
+      <li><b>The cat's jump</b> is a hand-built parabola with squash and stretch, played through the Web Animations API. The BJJ moves are <code>requestAnimationFrame</code> tweens on SVG transforms.</li>
+      <li><b>The photo tunnel</b> maps scroll position to 3D depth for each photo. Videos only load and play when they're close to you.</li>
+      <li><b>Motion-aware.</b> Turn on "reduce motion" in your system settings and the hero letters, card tilt, tunnel and jumps switch off, live, without a reload.</li>
+      <li><b>Keyboard-friendly games.</b> Holds and moves are real buttons, and the game you're not looking at is <code>inert</code>.</li>
+      <!-- Add once the repository is public:
+      <li><b>Source:</b> <a href="https://github.com/YOUR-USERNAME/website" target="_blank" rel="noopener">github.com/YOUR-USERNAME/website</a></li>
+      -->
+    </ul>
+   </div>
+  </dialog>
+
+  <script src="main.js"></script>
+</body>
+</html>

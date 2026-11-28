@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vivian Rodriguez Li — Résumé</title>
+<meta name="author" content="Vivian Rodriguez Li">
+<!--
+  Source for assets/vivian-rodriguez-li_resume.pdf (the public, phone-free résumé).
+  Rebuild the PDF after editing:
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
+    --print-to-pdf=assets/vivian-rodriguez-li_resume.pdf resume/resume.html
+-->
+<style>
+  @page { size: Letter; margin: 0.45in 0.5in; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9.6pt; line-height: 1.3; color: #111; }
+  h1 { font-size: 17pt; text-align: center; margin: 0 0 2pt; }
+  .contact { text-align: center; margin: 0 0 8pt; }
+  .contact a { color: #1a5fb4; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; margin: 9pt 0 4pt; padding-bottom: 1.5pt; border-bottom: 1px solid #111; }
+  p { margin: 0; }
+  .row { display: flex; justify-content: space-between; font-weight: 700; margin-top: 3pt; }
+  .role { font-style: italic; }
+  h3 { font-size: 9.6pt; text-decoration: underline; margin: 3pt 0 0; }
+  ul { margin: 1pt 0 0; padding-left: 18pt; }
+  li { margin: 0.5pt 0; }
+  .skills b { display: inline; }
+</style>
+</head>
+<body>
+  <h1>Vivian Rodriguez Li</h1>
+  <p class="contact">vivianerl49@berkeley.edu | San Francisco, CA | <a href="https://www.linkedin.com/in/vivian-rodriguez-li">linkedin.com/in/vivian-rodriguez-li</a></p>
+
+  <h2>Skills</h2>
+  <div class="skills">
+    <p><b>Frontend:</b> JavaScript (ES6+), TypeScript, Vue.js, Quasar, HTML5, CSS3</p>
+    <p><b>Backend &amp; Data:</b> Java, Spring Boot, REST APIs, PostgreSQL, Python</p>
+    <p><b>AI &amp; Tools:</b> Claude, prompt engineering, Figma, Storybook, Git</p>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <div class="row"><span>Banyan Infrastructure | San Francisco, CA</span><span>Nov 2023 - Present</span></div>
+  <p class="role">Software Engineer, Full Stack (Project Finance Platform)</p>
+  <ul>
+    <li>Delivered 24+ end-to-end client-facing features across Vue.js/Quasar/TypeScript and Java/Spring Boot, partnering with product, design, QA and support; broke down PRDs into tickets, wrote technical design docs, and authored user documentation for Customer Success and QA.</li>
+    <li>Use Claude daily to develop code, and maintain markdown instruction files as prompt engineering to guide AI output in development workflows.</li>
+  </ul>
+  <h3>Shared Component Library (Twig Design System)</h3>
+  <ul>
+    <li>Helped lead two engineers to finish a shared Vue/TypeScript component library, built in Storybook to match the Twig design system, giving the platform's apps one standardized set of reusable UI components.</li>
+    <li>Worked with the UI designer to prioritize example charts and tables, since those are what users rely on most; built Table features (pagination, recursive rows, metric and equation tables), multi-axis and custom-color charts, and loading states.</li>
+    <li>Wrote ticket requirements using engineering prompting and the Figma integration in Claude to produce accurate specs from the designs.</li>
+  </ul>
+  <h3>Dashboard Builder (full stack)</h3>
+  <ul>
+    <li>Built a configurable portfolio dashboard (tile library, multi-step configuration, preview, drag-to-reorder layout), letting customers compose their own reporting views instead of requesting bespoke pages.</li>
+    <li>Built the Spring Boot APIs that create tiles and retrieve their configured values from PostgreSQL.</li>
+    <li>Developed the tile type enum that drives tile-library metadata and enforces per-tile limits (entities, fields, periods, frequency), giving the UI and API one source of truth.</li>
+    <li>Built reusable month/period, entity (hierarchy tree, search, filters) and field pickers shared across five tile types.</li>
+  </ul>
+  <h3>Tax Equity Phase II (frontend; authored technical design doc)</h3>
+  <ul>
+    <li>Delivered the new Transferee and Sponsor organization types end to end: Data Vault side panel, filterable organizations table, and a Portfolio Management page with Performance and Investments tabs.</li>
+    <li>Extended Net Cash Flow and Allocations forecast-vs-actuals tables to surface tax credit transfer proceeds and distributions, with exports.</li>
+    <li>Added proceeds allocation inputs with 100%-sum validation across parties, and global-nav search routing for sponsors, investors and transferees.</li>
+  </ul>
+  <h3>Excel Importer (frontend lead)</h3>
+  <ul>
+    <li>Led frontend for the importer, cutting internal Customer Success manual effort by ~50% and making customer data onboarding easier.</li>
+    <li>Built the spreadsheet widget with annotation, table segmentation and field/unit mapping, plus guardrails: unit selection, a forced auto-format step, and import-library success indicators.</li>
+  </ul>
+
+  <div class="row"><span>KENDO Brands | San Francisco, CA</span><span>May 2022 - Aug 2022</span></div>
+  <p class="role">Data Analyst Intern</p>
+  <ul>
+    <li>Built 5+ dashboards from Microsoft Dynamics AX data for real-time monitoring of inventory, risk and punctuality; developed an internal Product Request Form website used by 15+ coworkers.</li>
+  </ul>
+
+  <h2>Education</h2>
+  <div class="row"><span>University of California, Berkeley | Berkeley, CA</span><span>May 2023</span></div>
+  <p class="role">B.A. in Applied Mathematics, concentration Data Science | GPA: 3.6</p>
+  <p><b>Relevant Coursework:</b> Structure and Interpretation of Computer Programs, Data Structures, Discrete Mathematics, Linear Algebra</p>
+</body>
+</html>
