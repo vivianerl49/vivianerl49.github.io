@@ -236,7 +236,7 @@
      Reveal on scroll
      ========================================================== */
   function initReveal() {
-    const els = document.querySelectorAll(".about-copy, .case, .testimonial, .work-item, .passion, .wall, .contact-actions");
+    const els = document.querySelectorAll(".about-copy, .skill-groups, .case, .testimonial, .work-item, .passion, .wall, .contact-actions");
     els.forEach((el) => el.classList.add("reveal"));
     const io = new IntersectionObserver((entries) => {
       entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("visible"); io.unobserve(en.target); } });
